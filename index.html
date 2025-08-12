@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-Hans-CN">
+
+<head>
+    <meta charset=" UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- 网站语言 -->
+    <meta property="og:locale" content="zh_Hans_CN" />
+
+    <!-- 网站图标 -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:image" name="twitter:image" content="/icon.webp" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/icon.png" sizes="any" />
+
+    <!-- 网站网址 -->
+    <meta property="og:url" content="https://xynhub.cn" />
+
+    <!-- 标题 -->
+    <title>xynhub-中国小药娘自己的集合门户</title>
+    <meta property="og:title" name="twitter:title" content="xynhub-中国小药娘自己的集合门户" />
+    <meta name="application-name" content="xynhub-中国小药娘自己的集合门户" />
+
+    <!-- 网站类型 -->
+    <meta property="og:type" content="website" />
+
+    <!-- 手机兼容承诺 -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+
+    <!-- 作者信息 -->
+    <meta name="author" content="绪方小原" />
+
+    <!-- 版权信息 -->
+    <meta name="copyright" content="Copyright © 2025 小原酱" />
+
+    <meta name="robots" content="index, follow" />
+
+    <!-- 描述信息 -->
+    <meta name="description" property="og:description"
+        content="两个xyn想出来的一个站点，立志收集全部有关于xyn的实用站点。本站使用HTTPS并支持ipv4/ipv6访问，推荐使用现代浏览器（如Chrome、Firefox、Safari）访问。" />
+
+    <!-- 关键词 -->
+    <meta name="keywords" content="小原,小原酱,洛嗷呜,
+            小药娘,集合门户,跨性别,mtf,
+            xyn,Collection portal,transgender,
+            Ogata Kohara,luoaowoo" />
+
+    <!-- 导入css -->
+    <link rel="stylesheet" href="/style/main-style.css" />
+    <link rel="stylesheet" href="/style/mobile-style.css" />
+
+    <!-- 导入javascript脚本 -->
+    <script src="/script/var.js" defer></script>
+    <script src="/script/vue.js" defer></script>
+    <script src="/script/main.js" defer></script>
+    <script src="/script/mobile.js" defer></script>
+    <script src="/script/nav.js" defer></script>
+    <script src="/script/animation-test.js" defer></script>
+
+</head>
+
+<body>
+    <div class="loading-overlay" id="loadingOverlay">
+      <div class="loading-spinner"></div>
+    </div>
+    <div id="menu-bg-blur"></div>
+    <main id="app">
+        <section>
+            <ul id="nav">
+                <a href="/">
+                    <img src="/icon.png" alt="Logo" class="icon">
+                </a>
+                <li class="slide1"></li>
+                <li class="slide2"></li>
+                <li><a href="#hero">首页</a></li>
+                <li><a href="#about">关于本站</a></li>
+                <li><a href="#kohara">小原的观点</a></li>
+                <li><a href="#tell">对妳说的话</a></li>
+                <li><a href="#time">时局看法</a></li>
+                <li><a href="#useful">有用的站点</a></li>
+            </ul>
+        </section>
+        <section id="nav2">
+            <div class="nav2-inner">
+                <a href="/">
+                    <img src="/icon.png" alt="Logo" class="icon">
+                </a>
+                <button type="button" id="nav2-toggle">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32">
+                        <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                            stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+            <div id="realnav2" class="menu-modal" tabindex="-1">
+                <div class="menu-modal-header">
+                    <button class="menu-close-btn" type="button" id="nav2-close" tabindex="0" aria-label="关闭菜单">
+                        <svg width="24" height="24" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                fill="none" d="M6 6l12 12M6 18L18 6" />
+                        </svg>
+                    </button>
+                    <h2 class="menu-title">菜单</h2>
+                </div>
+                <nav class="menu-modal-nav">
+                    <ul>
+                        <li><a href="#hero">首页</a></li>
+                        <li><a href="#about">关于本站</a></li>
+                        <li><a href="#kohara">小原的观点</a></li>
+                        <li><a href="#tell">对妳说的话</a></li>
+                        <li><a href="#time">时局看法</a></li>
+                        <li><a href="#useful">有用的站点</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </section>
+        <section id="hero">
+            <div class="hero">
+                <div class="hero-text">
+                    <h1 class="logo">xynhub</h1>
+                    <img src="/src/logo.png" alt="XynHub" class="logo2">
+                    <h2 class="subtitle">中国小药娘自己的集合门户</h2>
+                </div>
+                <div class="tips">
+                    下滑了解更多
+                </div>
+            </div>
+        </section>
+        <section id="text">
+            <div class="card-animate">
+                欢迎你来到这里~
+                <br />
+                在2025的某一天，我们发现xynhub.cn域名没人注册，于是……
+            </div>
+            <div class="card-animate">
+                <h2 id="about">关于本站</h2>
+                <p>
+                    这是一个收集跨性别相关站点以及我们对当前相关热点发表评论的集合门户，
+                    致力于收集所有对跨性别有帮助或实用的日常网站。
+                </p>
+                <p class="xss">
+                    小声说：现在未成年无证含糖挺多的，wiki给的是学术指导，
+                    <br>
+                    我们希望在这里收集或构建更实际的（例如说借助Ai技术给一个用药参考）
+                    <br>
+                    社区里的部分天才对于我们是很有误导性的（引用一个表情包：这对青少年的影响不可计量）
+                </p>
+                <h3 id="dev">本站开发者</h3>
+                <div class="dev">
+                    <span class="card-animate">
+                        <a href="https://blog.meowhead.cn">
+                            <img src="https://q1.qlogo.cn/g?b=qq&nk=3231296692&s=640" alt="koharachan">
+                            <br />
+                            小原
+                        </a>
+                    </span>
+                    <span class="card-animate">
+                        <a href="https://www.luoaowoo.top">
+                            <img src="https://q1.qlogo.cn/g?b=qq&nk=204987165&s=640" alt="luoaowoo">
+                            <br />
+                            luoaowoo
+                        </a>
+                    </span>
+                </div>
+            </div>
+        </section>
+        <section id="kohara">
+            
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+
+</html>
